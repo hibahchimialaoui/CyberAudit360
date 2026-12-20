@@ -1,6 +1,6 @@
 # Apprendre l'audit SI avec CyberAudit360
 
-Ce dossier contient un cours court pour chaque issue du projet. Chaque fichier est écrit **avant** le travail
+Ce dossier contient, en français, un cours court pour chaque issue du projet. Chaque fichier est écrit **avant** le travail
 technique de l'issue et répond toujours aux mêmes questions :
 
 1. **De quoi parle-t-on ?** La notion d'audit ou de gestion des risques concernée.

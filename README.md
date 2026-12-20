@@ -1,22 +1,22 @@
 # CyberAudit360
 
-Application web de pilotage d'audit SI et de gestion des risques : missions, actifs, contrôles, preuves,
-constats, risques (matrice 5×5), plans d'action, tableau de bord et rapport PDF.
+Web application to run IT audit engagements and manage the related risks: audit missions, assets,
+controls, evidence, findings, risks (5×5 matrix), action plans, dashboard and PDF report.
 
-> Projet d'apprentissage. Toutes les données sont **fictives** (organisation de démonstration :
-> Nordalys Banque, banque inventée). Aucun secret ni donnée réelle dans ce dépôt.
+> Learning project. All data is **fictitious** (demo organization: Nordalys Bank, an invented retail bank).
+> No secrets and no real data in this repository.
 
 ## Documentation
 
-- [Fiche de cadrage](docs/cadrage/fiche-cadrage.md)
-- [Périmètre V1 (MoSCoW)](docs/cadrage/perimetre-moscow.md)
-- [Glossaire](docs/glossaire.md)
-- [Cours « Apprendre l'audit SI »](docs/apprendre/README.md), un chapitre par issue
+- [Project charter](docs/scoping/project-charter.md)
+- [V1 scope (MoSCoW)](docs/scoping/scope-moscow.md)
+- [Glossary](docs/glossary.md)
+- [Learning notes (French)](docs/learn/fr/README.md): one chapter per issue explaining the audit concepts behind it
 
-## Stack prévue
+## Planned stack
 
-Next.js + TypeScript (strict), PostgreSQL, Prisma, Docker, Vitest et Playwright.
+Next.js + TypeScript (strict), PostgreSQL, Prisma, Docker, Vitest and Playwright.
 
-## Avancement
+## Progress
 
-Suivi par milestones (M0 à M8) et issues dans l'onglet Issues du dépôt.
+Tracked with milestones (M0 to M8) and issues in the Issues tab.
